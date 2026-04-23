@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SRE & DevOps Portfolio</title>
+<meta name="description" content="Minimalist, 512KB Club compliant SRE/DevOps Portfolio">
+<style>
+:root{--bg:#121212;--fg:#e0e0e0;--ac:#ff5252;--gr:#aaa;--cb:#1e1e1e;--br:#333}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;background:var(--bg);color:var(--fg);line-height:1.6;max-width:800px;margin:0 auto;padding:2rem 1rem}
+header{border-bottom:1px solid var(--br);padding-bottom:1rem;margin-bottom:2rem;display:flex;justify-content:space-between;align-items:flex-end}
+h1,h2,h3{font-weight:normal}h1{font-size:1.5rem}
+h2{font-size:1.2rem;margin:2rem 0 1rem;color:var(--ac);border-bottom:1px dashed var(--br);display:inline-block}
+a{color:var(--fg);text-decoration:underline;text-decoration-color:var(--gr);text-underline-offset:3px}
+a:hover{color:var(--ac);text-decoration-color:var(--ac)}
+ul{list-style-type:none}li{margin-bottom:1rem}
+pre{background:var(--cb);padding:1rem;overflow-x:auto;border:1px solid var(--br);font-size:.9em;margin:1rem 0}
+code{background:var(--cb);padding:.1rem .3rem;border:1px solid var(--br);font-size:.9em}
+pre code{padding:0;border:none;background:none}
+.date{color:var(--gr);font-size:.9em;display:inline-block;width:120px}
+.fl li{display:flex;flex-direction:column}
+@media (min-width:600px){.fl li{flex-direction:row}}
+.icon{width:1.2em;height:1.2em;fill:currentColor;vertical-align:middle;margin-right:.2rem}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--br);font-size:.9em;color:var(--gr);text-align:center}
+</style>
+</head>
+<body>
+<header>
+<div><h1>~/berke</h1><p>SRE, Systems & Minimalist Web</p></div>
+</header>
+<main>
+<section id="about">
+<h2>> cat about.txt</h2>
+<p>Hello. I'm an SRE and systems engineer. I focus on system reliability, kernel optimizations, and minimalist architectures. I believe in the "Less is more" principle and avoid complexity. This site is compliant with the 512KB Club standards.</p>
+</section>
+<section id="notes">
+<h2>> ls -l /var/log/notes/</h2>
+<ul class="fl">
+<li><span class="date"></span><div><p><em>No notes found.</em></p></div></li>
+</ul>
+</section>
+<section id="projects">
+<h2>> find /sys/class/ -type l</h2>
+<p><em>No projects found.</em></p>
+</section>
+<section id="contact">
+<h2>> ping -c 3 user@berke</h2>
+<p style="display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1rem">
+<a href="mailto:berke44gulec@outlook.com"><svg class="icon" viewBox="0 0 24 24"><path d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z"/></svg>Email</a>
+<a href="https://github.com/berke44gulec"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12C2 16.42 4.87 20.17 8.84 21.5C9.34 21.58 9.5 21.27 9.5 21C9.5 20.77 9.5 20.14 9.5 19.31C6.73 19.91 6.14 17.97 6.14 17.97C5.68 16.81 5.03 16.5 5.03 16.5C4.12 15.88 5.1 15.9 5.1 15.9C6.1 15.97 6.63 16.93 6.63 16.93C7.5 18.45 8.97 18 9.54 17.76C9.63 17.11 9.89 16.67 10.17 16.42C7.95 16.17 5.62 15.31 5.62 11.5C5.62 10.39 6.01 9.5 6.66 8.78C6.55 8.54 6.2 7.5 6.75 6.15C6.75 6.15 7.59 5.88 9.5 7.17C10.29 6.95 11.15 6.84 12 6.84C12.85 6.84 13.71 6.95 14.5 7.17C16.41 5.88 17.25 6.15 17.25 6.15C17.8 7.5 17.45 8.54 17.35 8.78C18 9.5 18.38 10.39 18.38 11.5C18.38 15.32 16.04 16.16 13.81 16.41C14.17 16.72 14.5 17.33 14.5 18.26C14.5 19.6 14.5 20.68 14.5 21C14.5 21.27 14.66 21.59 15.17 21.5C19.14 20.16 22 16.42 22 12C22 6.48 17.52 2 12 2Z"/></svg>GitHub</a>
+<a href="https://linkedin.com/in/44bg"><svg class="icon" viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C13.93 9.94 13.3 10.66 12.96 11.14V10.13H10.19V18.5H12.96V13.83C12.96 12.61 13.19 11.83 14.34 11.83C15.5 11.83 15.5 12.75 15.5 13.91V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>LinkedIn</a>
+</p>
+</section>
+</main>
+<footer>
+<p>Size &lt; 512KB | Vanilla HTML/CSS | Zero JS</p>
+</footer>
+</body>
+</html>
